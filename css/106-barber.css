@@ -2512,3 +2512,18 @@ main {
 .booking-cta-content > *:last-child {
     margin-bottom: 0 !important;
 }
+
+.relaxation-category .category-image {
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin: 20px 0 25px;
+}
+
+.relaxation-category .category-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
